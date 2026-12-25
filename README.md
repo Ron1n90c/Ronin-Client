@@ -4,7 +4,9 @@ Sends your fights to Ronin after you close WoW. Without names. You get your tips
 
 For World of Warcraft Retail and WoW: Forever. Free. Powered by Rust.
 
-**[Download](https://github.com/Ron1n90c/Ronin-Client/releases)** · [ron1n.cc](https://ron1n.cc) · Beta
+**[Download for Windows](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/Ronin_Client_Setup.exe)** · **[Download for Linux](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/Ronin_Client-x86_64.AppImage)**
+
+Beta 0.1.9 · [What is new](CHANGELOG.md) · [SHA-256 of the files](download/SHA256SUMS.txt) · [ron1n.cc](https://ron1n.cc)
 
 ![Ronin Client is light](images/ronin_client_light.png)
 
