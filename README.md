@@ -28,7 +28,7 @@ You also need the free Ronin - GSE Suite add-on, for the best tips. With the pub
 
 ## What it sends
 
-- Your own lines in your fights: spells, damage, healing, health, gear, time and zone
+- The lines about you in your fights, what you do and what is done to you: spells, damage, healing, health, gear, time and zone. Another player in such a line becomes P2, P3 and so on
 - The /ronin report of the add-on: class, talents, macros and refused spells
 
 ## What it never sends
