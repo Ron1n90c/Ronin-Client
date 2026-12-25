@@ -1,0 +1,21 @@
+Ronin Client
+Copyright (c) 2026 Ron1n90c (Ron1n). All rights reserved.
+
+You may download and use the Ronin Client for free, for yourself, on as many of your computers as you like.
+
+Without written permission from Ron1n you may not:
+- copy, publish, mirror, sell or pass on the program or parts of it (please share the link to this page instead)
+- change it, or publish a changed version of it
+- use the name Ronin, the logo or the pictures for something else
+
+The source code is not public. Seeing this repository gives no right to its content beyond what is written here.
+
+The program is given as it is, without any warranty.
+
+It contains open source libraries and the Poppins font. They belong to their authors and stay under their own
+licenses: see THIRD_PARTY.txt.
+
+World of Warcraft and Blizzard Entertainment are trademarks of Blizzard Entertainment, Inc.
+The Ronin Client is not made, supported or approved by Blizzard Entertainment.
+
+Author proof: RONIN-AP1-2299356FE73A918DF5186BE8090E45069983149A
