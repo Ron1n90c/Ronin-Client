@@ -1,5 +1,12 @@
 # What is new
 
+## 0.3.2, 27 December 2026
+
+- Tells you when your report has an answer on ron1n.cc
+- Tells you once when there is a new Ronin Client or a new Ronin add-on
+- It asks only a few times a day and never while WoW runs
+- One switch in Settings turns all messages off: "Tell me the news"
+
 ## 0.3.1, 27 December 2026
 
 - New window: Home, My fights, What I sent and Settings, everything on the left
