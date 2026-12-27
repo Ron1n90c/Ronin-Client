@@ -6,7 +6,7 @@ For World of Warcraft Retail and WoW: Forever. Free, no account. Powered by Rust
 
 **[Windows](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/Ronin_Client_Setup.exe)** · **[Linux, AppImage](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/Ronin_Client-x86_64.AppImage)** · **[Debian, Ubuntu, Mint](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/ronin-client_amd64.deb)**
 
-Version 0.3.3 · [What is new](CHANGELOG.md) · [SHA-256 of the files](download/SHA256SUMS.txt) · [ron1n.cc/client.html](https://ron1n.cc/client.html)
+Version 0.3.4 · [What is new](CHANGELOG.md) · [SHA-256 of the files](download/SHA256SUMS.txt) · [ron1n.cc/client.html](https://ron1n.cc/client.html)
 
 ![The start page of the Ronin Client](images/ronin_client.png)
 

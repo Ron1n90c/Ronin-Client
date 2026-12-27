@@ -1,5 +1,13 @@
 # What is new
 
+## 0.3.4, 27 December 2026
+
+- A message for every answer: you now also hear from us while we still look at your report
+- Sent a report on ron1n.cc by hand? Put its code under What I sent, and the client tells you when we answer
+- Everyone gets only the answers to the own reports
+- Much lighter while it waits: about 20 times less processor time in our test on Linux (0.01 % of one core), and nothing is written to your disk
+- The open window rests too: after a minute without mouse and keys the stars stand still
+
 ## 0.3.3, 27 December 2026
 
 - Speaks 11 languages: English, German, French, Spanish, Italian, Portuguese, Romanian, Russian, Chinese (simplified and traditional) and Korean
