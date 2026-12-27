@@ -1,30 +1,30 @@
 # Ronin Client
 
-Sends your fights to Ronin after you close WoW. Without names. You get your tips back.
+Help us build better macros. You play, you close WoW, and your real fights show us what to repair.
 
-For World of Warcraft Retail and WoW: Forever. Free. Powered by Rust.
+For World of Warcraft Retail and WoW: Forever. Free, no account. Powered by Rust.
 
-**[Download for Windows](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/Ronin_Client_Setup.exe)** · **[Download for Linux](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/Ronin_Client-x86_64.AppImage)**
+**[Windows](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/Ronin_Client_Setup.exe)** · **[Linux, AppImage](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/Ronin_Client-x86_64.AppImage)** · **[Debian, Ubuntu, Mint](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/ronin-client_amd64.deb)**
 
-Beta 0.1.9 · [What is new](CHANGELOG.md) · [SHA-256 of the files](download/SHA256SUMS.txt) · [ron1n.cc](https://ron1n.cc)
+Version 0.3.1 · [What is new](CHANGELOG.md) · [SHA-256 of the files](download/SHA256SUMS.txt) · [ron1n.cc/client.html](https://ron1n.cc/client.html)
 
-![Ronin Client is light](images/ronin_client_light.png)
+![The start page of the Ronin Client](images/ronin_client.png)
 
 ## Start
 
 **Windows**
 
-1. Open `Ronin_Client_Setup.exe`. Windows may show a blue window, because the program is new and has no paid signature: press "More info", then "Run anyway".
+1. Open `Ronin_Client_Setup.exe`. Windows may show a blue window, because the program is new and not signed yet: press "More info", then "Run anyway".
 2. Press "Yes, send my fights".
 3. Play.
 
 **Linux**
 
-1. Make `Ronin_Client-x86_64.AppImage` executable and open it.
+1. Make `Ronin_Client-x86_64.AppImage` executable and open it. Or install the .deb on Debian, Ubuntu and Mint.
 2. Press "Yes, send my fights".
 3. Play.
 
-You also need the free Ronin - GSE Suite add-on, for the best tips. With the public add-on type `/combatlog` once in WoW before you fight.
+You also need the free Ronin - GSE Suite add-on. Since version 5.7.0 it turns the combat log on by itself.
 
 ## What it sends
 
@@ -36,15 +36,17 @@ You also need the free Ronin - GSE Suite add-on, for the best tips. With the pub
 - Names of players, chat, emotes, your account, anything else on your computer
 - Anything at all before you say yes
 
-"What I sent" in the program shows every file exactly as it left your computer.
+"What I sent" in the program shows every file exactly as it left your computer. One click deletes it, here and on ron1n.cc. After 30 days it is gone anyway.
+
+![Your own fights](images/my_fights.png)
 
 ## Good to know
 
 - It reads nothing while you play. Your fights go after you close the game.
-- It starts with your computer if you want. You can turn everything off in Settings.
+- X closes only the window. A very small part waits next to the clock. You can turn everything off in Settings.
+- Three looks: Ronin, Classic and Light.
 - Updates: one click in Settings. It installs only a file that is exactly the one Ronin made (SHA-256).
-- This is a beta. The Windows version is new and we are happy about every report.
-- The Delete button does not remove files from ron1n.cc yet. This comes soon. Until then, open an issue here with the code of your file (L-... or R-...) and we delete it.
+- See what became of your fights on [ron1n.cc/reports.html](https://ron1n.cc/reports.html).
 
 ## Copyright
 

@@ -1,5 +1,16 @@
 # What is new
 
+## 0.3.1, 27 December 2026
+
+- New window: Home, My fights, What I sent and Settings, everything on the left
+- My fights: how active you were and every spell with casts per minute, only facts from your own combat log
+- Three looks: Ronin, Classic and Light, with a calm sky of stars you can switch off
+- X closes only the window, a small part waits next to the clock
+- One click from What I sent to its status on ron1n.cc
+- Delete works on ron1n.cc too: one entry or everything
+- New: a .deb for Debian, Ubuntu and Mint
+- Lighter: a few MB of memory while it waits
+
 ## 0.1.9 beta, 25 December 2026
 
 First public beta of the Ronin Client.
