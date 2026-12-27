@@ -1,7 +1,7 @@
 The Ronin Client contains these open source libraries. Thank you to everyone who made them.
-They stay under their own licenses. The license is named next to each library, the texts follow below the list.
+They stay under their own licenses.
 
-Font: Poppins, SIL Open Font License 1.1, https://openfontlicense.org
+Fonts: Poppins, Montserrat (Cyrillic letters) and Noto Sans CJK (eleven letters for the names of languages), SIL Open Font License 1.1, https://openfontlicense.org
 Program start on Linux: AppImage type 2 runtime, MIT License
 Installer on Windows: NSIS, zlib/libpng License
 
@@ -11,6 +11,7 @@ adler2 2.0.1 (0BSD OR MIT OR Apache-2.0)
 ahash 0.8.17 (MIT OR Apache-2.0)
 aho-corasick 1.1.5 (Unlicense OR MIT)
 arboard 3.7.0 (MIT OR Apache-2.0)
+arc-swap 1.9.5 (MIT OR Apache-2.0)
 arrayvec 0.7.9 (MIT OR Apache-2.0)
 as-raw-xcb-connection 1.0.1 (MIT OR Apache-2.0)
 ash 0.38.0+1.3.281 (MIT OR Apache-2.0)
@@ -47,6 +48,7 @@ codespan-reporting 0.11.1 (Apache-2.0)
 concurrent-queue 2.5.0 (Apache-2.0 OR MIT)
 cpufeatures 0.2.17 (MIT OR Apache-2.0)
 crc32fast 1.5.6 (MIT OR Apache-2.0)
+crossbeam-queue 0.3.14 (MIT OR Apache-2.0)
 crossbeam-utils 0.8.23 (MIT OR Apache-2.0)
 crypto-common 0.1.7 (MIT OR Apache-2.0)
 cursor-icon 1.2.0 (MIT OR Apache-2.0 OR Zlib)
@@ -120,6 +122,7 @@ image 0.25.10 (MIT OR Apache-2.0)
 indexmap 2.15.0 (Apache-2.0 OR MIT)
 itoa 1.0.19 (MIT OR Apache-2.0)
 khronos-egl 6.0.0 (MIT/Apache-2.0)
+ksni 0.3.9 (Unlicense)
 libc 0.2.192 (MIT OR Apache-2.0)
 libloading 0.8.9 (ISC)
 linux-raw-sys 0.12.1 (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT)
@@ -145,6 +148,7 @@ owned_ttf_parser 0.25.3 (Apache-2.0)
 parking 2.2.1 (Apache-2.0 OR MIT)
 parking_lot 0.12.5 (MIT OR Apache-2.0)
 parking_lot_core 0.9.12 (MIT OR Apache-2.0)
+pastey 0.2.4 (MIT OR Apache-2.0)
 percent-encoding 2.3.2 (MIT OR Apache-2.0)
 pin-project-lite 0.2.19 (Apache-2.0 OR MIT)
 piper 0.2.5 (MIT OR Apache-2.0)
@@ -206,6 +210,7 @@ subtle 2.6.1 (BSD-3-Clause)
 syn 2.0.119 (MIT OR Apache-2.0)
 syn 3.0.10 (MIT OR Apache-2.0)
 synstructure 0.14.0 (MIT)
+task-local 0.1.1 (MIT OR Apache-2.0)
 tauri-winrt-notification 0.7.3 (MIT OR Apache-2.0)
 termcolor 1.4.1 (Unlicense OR MIT)
 thiserror 1.0.69 (MIT OR Apache-2.0)
@@ -714,7 +719,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ==============================================================================
-For: adler2 2.0.1, async-channel 2.5.0, async-executor 1.14.1, async-fs 2.3.0, async-io 2.7.0, async-lock 3.5.0, async-net 2.0.0, async-process 2.6.0, async-recursion 1.2.0, async-signal 0.2.15, async-task 4.8.0, async-trait 0.1.92, atomic-waker 1.1.2, blocking 1.7.0, concurrent-queue 2.5.0, displaydoc 0.2.7, endi 1.1.1, event-listener 5.4.2, event-listener-strategy 0.5.4, fastrand 2.5.0, futures-lite 2.7.0, glow 0.16.0, itoa 1.0.19, khronos-egl 6.0.0, linux-raw-sys 0.12.1, linux-raw-sys 0.4.15, once_cell 1.21.4, ordered-stream 0.2.1, parking 2.2.1, pin-project-lite 0.2.19, piper 0.2.5, polling 3.12.0, proc-macro-crate 3.5.0, proc-macro2 1.0.107, quote 1.0.47, rustc-hash 1.1.0, rustc-hash 2.1.5, rustix 0.38.44, rustix 1.1.7, rustversion 1.0.23, serde 1.0.230, serde_core 1.0.230, serde_derive 1.0.230, serde_json 1.0.157, serde_repr 0.1.21, smol_str 0.2.2, syn 2.0.119, syn 3.0.10, thiserror 1.0.69, thiserror 2.0.24, thiserror-impl 1.0.69, thiserror-impl 2.0.24, unicode-ident 1.0.27, x11-dl 2.21.0, zmij 1.0.23, zvariant_utils 4.2.0
+For: adler2 2.0.1, async-channel 2.5.0, async-executor 1.14.1, async-fs 2.3.0, async-io 2.7.0, async-lock 3.5.0, async-net 2.0.0, async-process 2.6.0, async-recursion 1.2.0, async-signal 0.2.15, async-task 4.8.0, async-trait 0.1.92, atomic-waker 1.1.2, blocking 1.7.0, concurrent-queue 2.5.0, displaydoc 0.2.7, endi 1.1.1, event-listener 5.4.2, event-listener-strategy 0.5.4, fastrand 2.5.0, futures-lite 2.7.0, glow 0.16.0, itoa 1.0.19, khronos-egl 6.0.0, linux-raw-sys 0.12.1, linux-raw-sys 0.4.15, once_cell 1.21.4, ordered-stream 0.2.1, parking 2.2.1, pastey 0.2.4, pin-project-lite 0.2.19, piper 0.2.5, polling 3.12.0, proc-macro-crate 3.5.0, proc-macro2 1.0.107, quote 1.0.47, rustc-hash 1.1.0, rustc-hash 2.1.5, rustix 0.38.44, rustix 1.1.7, rustversion 1.0.23, serde 1.0.230, serde_core 1.0.230, serde_derive 1.0.230, serde_json 1.0.157, serde_repr 0.1.21, smol_str 0.2.2, syn 2.0.119, syn 3.0.10, thiserror 1.0.69, thiserror 2.0.24, thiserror-impl 1.0.69, thiserror-impl 2.0.24, unicode-ident 1.0.27, x11-dl 2.21.0, zmij 1.0.23, zvariant_utils 4.2.0
 ==============================================================================
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -741,7 +746,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ==============================================================================
-For: ahash 0.8.17, arrayvec 0.7.9, async-channel 2.5.0, async-executor 1.14.1, async-fs 2.3.0, async-io 2.7.0, async-lock 3.5.0, async-net 2.0.0, async-process 2.6.0, async-recursion 1.2.0, async-signal 0.2.15, async-task 4.8.0, atomic-waker 1.1.2, base64 0.22.1, bitflags 2.13.2, blocking 1.7.0, cfg-if 1.0.5, concurrent-queue 2.5.0, crossbeam-utils 0.8.23, displaydoc 0.2.7, equivalent 1.0.3, errno 0.3.15, event-listener 5.4.2, event-listener-strategy 0.5.4, fastrand 2.5.0, flate2 1.1.11, form_urlencoded 1.2.3, futures-lite 2.7.0, gethostname 1.1.0, glow 0.16.0, hashbrown 0.15.5, hashbrown 0.17.2, heck 0.5.0, idna 1.1.0, idna_adapter 1.2.2, indexmap 2.15.0, khronos-egl 6.0.0, linux-raw-sys 0.12.1, linux-raw-sys 0.4.15, lock_api 0.4.14, log 0.4.35, num-traits 0.2.19, once_cell 1.21.4, openssl-probe 0.1.6, ordered-stream 0.2.1, parking 2.2.1, parking_lot 0.12.5, parking_lot_core 0.9.12, percent-encoding 2.3.2, piper 0.2.5, png 0.18.1, polling 3.12.0, pollster 0.4.0, regex 1.13.2, regex-automata 0.4.19, regex-syntax 0.8.12, renderdoc-sys 1.1.0, rustc-hash 1.1.0, rustix 0.38.44, rustix 1.1.7, rustls 0.23.49, rustls-native-certs 0.7.3, rustls-pemfile 2.2.0, scoped-tls 1.0.1, scopeguard 1.2.0, signal-hook-registry 1.4.9, smallvec 1.16.7, smol_str 0.2.2, stable_deref_trait 1.2.1, ttf-parser 0.25.1, unicode-segmentation 1.14.0, unicode-width 0.1.14, unicode-xid 0.2.6, url 2.5.9, uuid 1.30.0, weezl 0.1.12
+For: ahash 0.8.17, arc-swap 1.9.5, arrayvec 0.7.9, async-channel 2.5.0, async-executor 1.14.1, async-fs 2.3.0, async-io 2.7.0, async-lock 3.5.0, async-net 2.0.0, async-process 2.6.0, async-recursion 1.2.0, async-signal 0.2.15, async-task 4.8.0, atomic-waker 1.1.2, base64 0.22.1, bitflags 2.13.2, blocking 1.7.0, cfg-if 1.0.5, concurrent-queue 2.5.0, crossbeam-queue 0.3.14, crossbeam-utils 0.8.23, displaydoc 0.2.7, equivalent 1.0.3, errno 0.3.15, event-listener 5.4.2, event-listener-strategy 0.5.4, fastrand 2.5.0, flate2 1.1.11, form_urlencoded 1.2.3, futures-lite 2.7.0, gethostname 1.1.0, glow 0.16.0, hashbrown 0.15.5, hashbrown 0.17.2, heck 0.5.0, idna 1.1.0, idna_adapter 1.2.2, indexmap 2.15.0, khronos-egl 6.0.0, linux-raw-sys 0.12.1, linux-raw-sys 0.4.15, lock_api 0.4.14, log 0.4.35, num-traits 0.2.19, once_cell 1.21.4, openssl-probe 0.1.6, ordered-stream 0.2.1, parking 2.2.1, parking_lot 0.12.5, parking_lot_core 0.9.12, percent-encoding 2.3.2, piper 0.2.5, png 0.18.1, polling 3.12.0, pollster 0.4.0, regex 1.13.2, regex-automata 0.4.19, regex-syntax 0.8.12, renderdoc-sys 1.1.0, rustc-hash 1.1.0, rustix 0.38.44, rustix 1.1.7, rustls 0.23.49, rustls-native-certs 0.7.3, rustls-pemfile 2.2.0, scoped-tls 1.0.1, scopeguard 1.2.0, signal-hook-registry 1.4.9, smallvec 1.16.7, smol_str 0.2.2, stable_deref_trait 1.2.1, ttf-parser 0.25.1, unicode-segmentation 1.14.0, unicode-width 0.1.14, unicode-xid 0.2.6, url 2.5.9, uuid 1.30.0, weezl 0.1.12
 ==============================================================================
 Apache License
                         Version 2.0, January 2004
@@ -1007,7 +1012,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ==============================================================================
-For: aho-corasick 1.1.5, byteorder-lite 0.1.0, memchr 2.8.4, termcolor 1.4.1, winapi-util 0.1.11
+For: aho-corasick 1.1.5, byteorder-lite 0.1.0, ksni 0.3.9, memchr 2.8.4, termcolor 1.4.1, winapi-util 0.1.11
 ==============================================================================
 This is free and unencumbered software released into the public domain.
 
@@ -1058,6 +1063,35 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+==============================================================================
+For: arc-swap 1.9.5
+==============================================================================
+Copyright (c) 2017 arc-swap developers
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
 
 ==============================================================================
 For: arrayvec 0.7.9
@@ -1667,7 +1701,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ==============================================================================
-For: async-trait 0.1.92, itoa 1.0.19, libc 0.2.192, litrs 1.1.0, proc-macro2 1.0.107, quote 1.0.47, rustc-hash 2.1.5, rustversion 1.0.23, serde 1.0.230, serde_core 1.0.230, serde_derive 1.0.230, serde_json 1.0.157, serde_repr 0.1.21, syn 2.0.119, syn 3.0.10, thiserror 1.0.69, thiserror 2.0.24, thiserror-impl 1.0.69, thiserror-impl 2.0.24, unicode-ident 1.0.27
+For: async-trait 0.1.92, itoa 1.0.19, libc 0.2.192, litrs 1.1.0, pastey 0.2.4, proc-macro2 1.0.107, quote 1.0.47, rustc-hash 2.1.5, rustversion 1.0.23, serde 1.0.230, serde_core 1.0.230, serde_derive 1.0.230, serde_json 1.0.157, serde_repr 0.1.21, syn 2.0.119, syn 3.0.10, thiserror 1.0.69, thiserror 2.0.24, thiserror-impl 1.0.69, thiserror-impl 2.0.24, unicode-ident 1.0.27
 ==============================================================================
 Apache License
                         Version 2.0, January 2004
@@ -2845,7 +2879,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ==============================================================================
-For: crossbeam-utils 0.8.23
+For: crossbeam-queue 0.3.14, crossbeam-utils 0.8.23
 ==============================================================================
 The MIT License (MIT)
 
@@ -7595,6 +7629,62 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+==============================================================================
+For: task-local 0.1.1
+==============================================================================
+This project is licensed under either of
+
+ * Apache License, Version 2.0, ([LICENSE-APACHE](LICENSE-APACHE) or http://www.apache.org/licenses/LICENSE-2.0)
+ * MIT license ([LICENSE-MIT](LICENSE-MIT) or http://opensource.org/licenses/MIT)
+
+at your option.
+
+==============================================================================
+For: task-local 0.1.1
+==============================================================================
+Apache License
+                        Version 2.0, January 2004
+                     http://www.apache.org/licenses/
+
+Copyright 2025 Bugen Zhao
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+==============================================================================
+For: task-local 0.1.1
+==============================================================================
+MIT License
+
+Copyright (c) 2025 Bugen Zhao
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
 ==============================================================================
 For: tauri-winrt-notification 0.7.3

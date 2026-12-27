@@ -1,5 +1,12 @@
 # What is new
 
+## 0.3.3, 27 December 2026
+
+- Speaks 11 languages: English, German, French, Spanish, Italian, Portuguese, Romanian, Russian, Chinese (simplified and traditional) and Korean
+- It takes the language of your computer. Choose another one in Settings, Language
+- The small messages and the menu next to the clock are translated too
+- The pages of ron1n.cc open in the same language
+
 ## 0.3.2, 27 December 2026
 
 - Tells you when your report has an answer on ron1n.cc
