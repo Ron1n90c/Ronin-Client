@@ -1,5 +1,11 @@
 # What is new
 
+## 0.3.5, 28 December 2026
+
+- Windows: the Ronin Client is now in the Microsoft Store, signed by Microsoft, without a warning window
+- You already have it? Get the one from the Store: your settings and what you sent stay, and the old version leaves by itself
+- Linux: the same version, as light as before
+
 ## 0.3.4, 27 December 2026
 
 - A message for every answer: you now also hear from us while we still look at your report

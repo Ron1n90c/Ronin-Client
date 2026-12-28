@@ -4,9 +4,9 @@ Help us build better macros. You play, you close WoW, and your real fights show 
 
 For World of Warcraft Retail and WoW: Forever. Free, no account. Powered by Rust.
 
-**[Windows](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/Ronin_Client_Setup.exe)** · **[Linux, AppImage](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/Ronin_Client-x86_64.AppImage)** · **[Debian, Ubuntu, Mint](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/ronin-client_amd64.deb)**
+**[Windows, Microsoft Store](https://apps.microsoft.com/detail/9P95TV8SPC7B)** · **[Linux, AppImage](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/Ronin_Client-x86_64.AppImage)** · **[Debian, Ubuntu, Mint](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/ronin-client_amd64.deb)**
 
-Version 0.3.4 · [What is new](CHANGELOG.md) · [SHA-256 of the files](download/SHA256SUMS.txt) · [ron1n.cc/client.html](https://ron1n.cc/client.html)
+Version 0.3.5 · [What is new](CHANGELOG.md) · [SHA-256 of the files](download/SHA256SUMS.txt) · [ron1n.cc/client.html](https://ron1n.cc/client.html)
 
 ![The start page of the Ronin Client](images/ronin_client.png)
 
@@ -14,9 +14,13 @@ Version 0.3.4 · [What is new](CHANGELOG.md) · [SHA-256 of the files](download/
 
 **Windows**
 
-1. Open `Ronin_Client_Setup.exe`. Windows may show a blue window, because the program is new and not signed yet: press "More info", then "Run anyway".
+1. Press [Microsoft Store](https://apps.microsoft.com/detail/9P95TV8SPC7B), then "Get". It is signed by Microsoft, there is no warning window, and the Store keeps it up to date.
 2. Press "Yes, send my fights".
 3. Play.
+
+You already have the version from here or from ron1n.cc? Just get the one from the Store: it takes your settings over and the old one leaves by itself.
+
+No Store on your computer? [Ronin_Client_Setup.exe](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/Ronin_Client_Setup.exe) is the same program. Windows may ask before it opens this file.
 
 **Linux**
 
