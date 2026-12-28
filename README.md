@@ -14,8 +14,6 @@ Version 0.3.6 · [What is new](CHANGELOG.md) · [SHA-256 of the files](download/
 
 A report shows what happened. Only you know how it felt. Open "What I sent", choose a report or a fight and press "Add a message". Our answer appears under your words, and a small notification tells you. We read every message. We cannot answer all of them, and not always on the same day.
 
-The version in the Microsoft Store gets this as soon as Microsoft has checked the update.
-
 ![A conversation in the Ronin Client](images/ronin_client_talk.png)
 
 ## Start
