@@ -6,9 +6,17 @@ For World of Warcraft Retail and WoW: Forever. Free, no account. Powered by Rust
 
 **[Windows, Microsoft Store](https://apps.microsoft.com/detail/9P95TV8SPC7B)** · **[Linux, AppImage](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/Ronin_Client-x86_64.AppImage)** · **[Debian, Ubuntu, Mint](https://github.com/Ron1n90c/Ronin-Client/raw/main/download/ronin-client_amd64.deb)**
 
-Version 0.3.5 · [What is new](CHANGELOG.md) · [SHA-256 of the files](download/SHA256SUMS.txt) · [ron1n.cc/client.html](https://ron1n.cc/client.html)
+Version 0.3.6 · [What is new](CHANGELOG.md) · [SHA-256 of the files](download/SHA256SUMS.txt) · [ron1n.cc/client.html](https://ron1n.cc/client.html)
 
 ![The start page of the Ronin Client](images/ronin_client.png)
+
+## Now we can talk (0.3.6)
+
+A report shows what happened. Only you know how it felt. Open "What I sent", choose a report or a fight and press "Add a message". Our answer appears under your words, and a small notification tells you. We read every message. We cannot answer all of them, and not always on the same day.
+
+The version in the Microsoft Store gets this as soon as Microsoft has checked the update.
+
+![A conversation in the Ronin Client](images/ronin_client_talk.png)
 
 ## Start
 
@@ -34,6 +42,7 @@ You also need the free Ronin - GSE Suite add-on. Since version 5.7.0 it turns th
 
 - The lines about you in your fights, what you do and what is done to you: spells, damage, healing, health, gear, time and zone. Another player in such a line becomes P2, P3 and so on
 - The /ronin report of the add-on: class, talents, macros and refused spells
+- A message you write next to a report, only when you press Send
 
 ## What it never sends
 

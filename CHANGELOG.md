@@ -1,5 +1,12 @@
 # What is new
 
+## 0.3.6, 28 December 2026
+
+- Now we can talk: under What I sent, write a message next to your report or your fight
+- Our answer appears there by itself, under your words. A small notification tells you, also when the window is closed
+- A number next to What I sent shows new answers, and the whole answer can be read in the program
+- Still as light as before: 0.005 % of one processor core while it waits, 0.01 % in the first minutes after a message (measured on Linux)
+
 ## 0.3.5, 28 December 2026
 
 - Windows: the Ronin Client is now in the Microsoft Store, signed by Microsoft, without a warning window
