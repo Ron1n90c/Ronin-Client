@@ -1,5 +1,12 @@
 # What is new
 
+## 0.4.0, 1 January 2027
+
+- Ready for Ronin 1.0, the new add-on: Ronin - Ultimate Class Macros
+- It wears the skin and the colour of your class that you chose in Ronin, and speaks the language you chose there. In Settings you can choose your own
+- Eight skins, golden letters and the frame of the new add-on
+- As light as before: about 4 MB of memory while it waits
+
 ## 0.3.6, 28 December 2026
 
 - Now we can talk: under What I sent, write a message next to your report or your fight

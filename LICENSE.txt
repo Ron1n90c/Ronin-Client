@@ -1,5 +1,5 @@
 Ronin Client
-Copyright (c) 2026 Ron1n90c (Ron1n). All rights reserved.
+Copyright (c) 2026-2027 Ron1n90c (Ron1n). All rights reserved.
 
 You may download and use the Ronin Client for free, for yourself, on as many of your computers as you like.
 
@@ -12,7 +12,7 @@ The source code is not public. Seeing this repository gives no right to its cont
 
 The program is given as it is, without any warranty.
 
-It contains open source libraries and the Poppins font. They belong to their authors and stay under their own
+It contains open source libraries and the Poppins and Cinzel fonts. They belong to their authors and stay under their own
 licenses: see THIRD_PARTY.txt.
 
 World of Warcraft and Blizzard Entertainment are trademarks of Blizzard Entertainment, Inc.
